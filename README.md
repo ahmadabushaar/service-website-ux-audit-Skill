@@ -8,6 +8,29 @@ UX audit for trade and service websites, from first visit to quote request, on 6
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Tests a service or trades website the way a real customer uses it: from landing to asking for a quote.
+- Checks every screen size, real performance (Core Web Vitals) and a slow-3G connection.
+- Uses customer personas and a conversion-funnel audit to find where visitors drop off.
+- Covers navigation, content, forms, contact options, trust signals and mobile.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Audit the UX of https://example.com
+
+> Why doesn't anyone contact me through my website?
+
+> Review my quote request form
+
+> How does my site look and perform on a cheap phone?
+
+## What you get
+
+A UX report with the leak points ranked by impact, and concrete fixes for each.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -39,6 +62,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتفحص موقع خدمات متل زبون حقيقي، من أول زيارة لطلب عرض السعر، وبتلاقي وين عم يضيع الزبون وكيف تصلحه.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/service-website-ux-audit-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
